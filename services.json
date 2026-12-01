@@ -3,6 +3,11 @@
   "stale": false,
   "services": [
     {
+      "name": "freeimage",
+      "status": "available",
+      "url": ""
+    },
+    {
       "name": "Spin Up",
       "status": "available",
       "url": "https://t.me/SpinUpTheBot"
@@ -43,5 +48,5 @@
       "url": ""
     }
   ],
-  "changed_at": 1796142781
+  "changed_at": 1796143210
 }
