@@ -3,6 +3,11 @@
   "stale": false,
   "services": [
     {
+      "name": "Freeimage Host",
+      "status": "available",
+      "url": "https://t.me/FreeimageHostBot"
+    },
+    {
       "name": "Spin Up",
       "status": "available",
       "url": "https://t.me/SpinUpTheBot"
@@ -28,11 +33,6 @@
       "url": ""
     },
     {
-      "name": "freeimage",
-      "status": "unavailable",
-      "url": ""
-    },
-    {
       "name": "Mafinity",
       "status": "unavailable",
       "url": ""
@@ -48,5 +48,5 @@
       "url": ""
     }
   ],
-  "changed_at": 1796143223
+  "changed_at": 1796143256
 }
