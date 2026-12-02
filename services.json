@@ -23,6 +23,11 @@
       "url": "https://t.me/teleglos"
     },
     {
+      "name": "ramindex",
+      "status": "updating",
+      "url": ""
+    },
+    {
       "name": "Alerts API",
       "status": "unavailable",
       "url": ""
@@ -48,5 +53,5 @@
       "url": ""
     }
   ],
-  "changed_at": 1796143256
+  "changed_at": 1796251446
 }
