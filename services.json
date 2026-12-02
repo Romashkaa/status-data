@@ -24,7 +24,7 @@
     },
     {
       "name": "ramindex",
-      "status": "issue",
+      "status": "updating",
       "url": ""
     },
     {
@@ -53,5 +53,5 @@
       "url": ""
     }
   ],
-  "changed_at": 1796251458
+  "changed_at": 1796251530
 }
