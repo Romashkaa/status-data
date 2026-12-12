@@ -8,11 +8,6 @@
       "url": "https://t.me/FreeimageHostBot"
     },
     {
-      "name": "Ramindex API",
-      "status": "available",
-      "url": ""
-    },
-    {
       "name": "Spin Up",
       "status": "available",
       "url": "https://t.me/SpinUpTheBot"
@@ -24,8 +19,8 @@
     },
     {
       "name": "Teleglos",
-      "status": "available",
-      "url": "https://t.me/teleglos"
+      "status": "updating",
+      "url": ""
     },
     {
       "name": "Alerts API",
@@ -48,10 +43,15 @@
       "url": ""
     },
     {
+      "name": "Ramindex API",
+      "status": "unavailable",
+      "url": ""
+    },
+    {
       "name": "Track Your Happiness",
       "status": "unavailable",
       "url": ""
     }
   ],
-  "changed_at": 1797014934
+  "changed_at": 1797087213
 }
