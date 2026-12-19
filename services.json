@@ -8,11 +8,6 @@
       "url": "https://t.me/FreeimageHostBot"
     },
     {
-      "name": "Ramindex API",
-      "status": "available",
-      "url": ""
-    },
-    {
       "name": "Spin Up",
       "status": "available",
       "url": "https://t.me/SpinUpTheBot"
@@ -43,6 +38,11 @@
       "url": ""
     },
     {
+      "name": "Ramindex API",
+      "status": "unavailable",
+      "url": ""
+    },
+    {
       "name": "Teleglos",
       "status": "unavailable",
       "url": ""
@@ -53,5 +53,5 @@
       "url": ""
     }
   ],
-  "changed_at": 1797379224
+  "changed_at": 1797667058
 }
