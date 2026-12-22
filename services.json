@@ -1,7 +1,22 @@
 {
-  "supervisor": "stopping",
+  "supervisor": "running",
   "stale": false,
   "services": [
+    {
+      "name": "Freeimage Host",
+      "status": "available",
+      "url": "https://t.me/FreeimageHostBot"
+    },
+    {
+      "name": "Spin Up",
+      "status": "available",
+      "url": "https://t.me/SpinUpTheBot"
+    },
+    {
+      "name": "Svetlana Systems",
+      "status": "available",
+      "url": ""
+    },
     {
       "name": "Alerts API",
       "status": "unavailable",
@@ -9,11 +24,6 @@
     },
     {
       "name": "Chamomile",
-      "status": "unavailable",
-      "url": ""
-    },
-    {
-      "name": "Freeimage Host",
       "status": "unavailable",
       "url": ""
     },
@@ -33,16 +43,6 @@
       "url": ""
     },
     {
-      "name": "Spin Up",
-      "status": "unavailable",
-      "url": ""
-    },
-    {
-      "name": "Svetlana Systems",
-      "status": "unavailable",
-      "url": ""
-    },
-    {
       "name": "Teleglos",
       "status": "unavailable",
       "url": ""
@@ -53,5 +53,5 @@
       "url": ""
     }
   ],
-  "changed_at": 1797955745
+  "changed_at": 1797955764
 }
